@@ -6,7 +6,7 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 
 ## Project creation
 
-* [clj-new](https://github.com/seancorfield/clj-new) - generate new project templates using just the `clj` command-line tool
+* [deps-new](https://github.com/seancorfield/deps-new) - generate new project templates using just the `clj` command-line tool
 * [clj-template](https://github.com/io-tupelo/clj-template) - Clone this template project and start writing code. Includes both Deps/CLI (+ Kaocha) and Leiningen (+ lein-test-refresh)
 
 ## Lint tool integration
@@ -16,7 +16,6 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 
 ## Build tool integration
 
-* [boot-tools-deps](https://github.com/seancorfield/boot-tools-deps) - plugin to use deps.edn dependencies from Boot
 * [lein-tools-deps](https://github.com/RickMoynihan/lein-tools-deps) - plugin to use deps.edn dependencies from Leiningen
 * [shadow-cljs](https://github.com/thheller/shadow-cljs) - ClojureScript compilation
 * [depify](https://github.com/hagmonk/depify) - creates or updates a deps.edn file for existing Leiningen projects
@@ -26,9 +25,13 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 
 ## Packaging
 
+* [tools.build](https://github.com/clojure/tools.build) - the official toolkit for building JARs, copying files/directories, AOT compilation, Java compilation, etc
+* [build-clj](https://github.com/seancorfield/build-clj) - a wrapper for `tools.build` that reduces boilerplate code
+
+### Community Packaging Tools
+
 * [clj.native-image](https://github.com/taylorwood/clj.native-image) - Generate GraalVM native images with Clojure CLI and deps.edn
 * [badigeon](https://github.com/EwenG/badigeon) - Clojure build library using tools.deps
-* [depstar](https://github.com/seancorfield/depstar) - Builds JARs, uberjars, does AOT, manifest generation, etc for tools.deps projects
 * [Pack](https://github.com/juxt/pack.alpha) - Clojure project packager using tools.deps
 * [revolt](https://github.com/mbuczko/revolt) - trampoline to building/packaging tasks, generates highly configurable [capsules](http://www.capsule.io/)
 * [cambada](https://github.com/luchiniatwork/cambada) - a packager for Clojure supporting jar, uberjar and GraalVM's native-image
