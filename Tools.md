@@ -90,3 +90,7 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 ## Migrations
 
 * [clj-migratus](https://gitlab.com/orangefoxcollective/clj-migratus) - A command line tool for managing migrations with Migratus
+
+## Security
+
+* [clj-watson](https://github.com/clj-holmes/clj-watson) - A command line tool for scanning dependencies for vulnerabilities.
