@@ -37,6 +37,7 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 * [cambada](https://github.com/luchiniatwork/cambada) - a packager for Clojure supporting jar, uberjar and GraalVM's native-image
 * [uberdeps](https://github.com/tonsky/uberdeps) - Uberjar builder for deps.edn projects
 * [vulcan](https://github.com/omnyway-labs/vulcan) - Tool to simplify workflow with Git-based Clojure dependencies using clojure.tools.deps
+* [jibbit](https://github.com/atomisthq/jibbit) - Build Clojure app into Container Image using jib (docker-less build)
 
 ## Continuous Integration
 * [DeLaGuardo/setup-clojure](https://github.com/DeLaGuardo/setup-clojure) - a GitHub Action step
