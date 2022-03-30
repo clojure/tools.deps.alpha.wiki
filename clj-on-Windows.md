@@ -14,7 +14,7 @@ Alternatively, download the latest version of the installer and run the download
 
 * https://download.clojure.org/install/win-install-1.11.0.1100.ps1
 
-If this Clojure version is out of date, look for the Linux version on [Getting Started](https://www.clojure.org/guides/getting_started) and replace the version from there into the url. I.e. https://download.clojure.org/install/win-install-1.11.0.1100.ps1 could become https://download.clojure.org/install/win-install-1.11.1.1121.ps1
+If this Clojure version is out of date, look for the Linux version on [Getting Started](https://www.clojure.org/guides/getting_started) and replace the version from there into the url. I.e. "https:/[]()/download.clojure.org/install/win-install-1.11.0.1100.ps1" could become "https:/[]()/download.clojure.org/install/win-install-1.11.1.1121.ps1"
 
 When you run the installer, you will be prompted with several possible install locations:
 
