@@ -7,7 +7,7 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 ## Project creation
 
 * [deps-new](https://github.com/seancorfield/deps-new) - generate new project templates using just the `clj` command-line tool
-* [neil](https://github.com/babashka/neil) - Run deps-new with no JVM startup time using `neil new`
+* [neil](https://github.com/babashka/neil) - Run `deps-new` with no JVM startup time using `neil new`
 * [clj-template](https://github.com/io-tupelo/clj-template) - Clone this template project and start writing code. Includes both Deps/CLI (+ Kaocha) and Leiningen (+ lein-test-refresh)
 
 ## Lint tool integration
