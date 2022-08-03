@@ -67,6 +67,7 @@ This is a page to collect tools that use or work with tools.deps.alpha (or the c
 * [deps-try](https://gitlab.com/eval/deps-try) - quickly try out dependencies on rebel-readline
 * [vizns](https://github.com/SevereOverfl0w/vizns) - visualize the relationships between namespaces and dependencies
 * [morpheus](https://github.com/benedekfazekas/morpheus) - visualize dependency graphs of variables
+* [neil](https://github.com/babashka/neil) - A CLI to add common aliases and features to deps.edn-based projects.
 
 ## Runtimes
 
