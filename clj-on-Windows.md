@@ -4,22 +4,22 @@ Currently, `clj` on Windows is in an alpha state. Please try it and provide feed
 
 Make sure [PowerShell 5](https://aka.ms/wmf5download) (or later, include [PowerShell Core](https://aka.ms/pscore6)) and [.NET Core SDK 2.1+ or .NET Framework 4.5+](https://www.microsoft.com/net/download) (or later) are installed. Also install Java 8+ and set JAVA_HOME in your environment variables. Then run:
 
-`Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://download.clojure.org/install/win-install-1.11.1.1113.ps1')`
+`Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://download.clojure.org/install/win-install-1.11.1.1165.ps1')`
 
 or shorter
 
-`iwr -useb download.clojure.org/install/win-install-1.11.1.1113.ps1 | iex`
+`iwr -useb download.clojure.org/install/win-install-1.11.1.1165.ps1 | iex`
 
 Alternatively, download the latest version of the installer and run the downloaded copy:
 
-* https://download.clojure.org/install/win-install-1.11.1.1113.ps1
+* https://download.clojure.org/install/win-install-1.11.1.1165.ps1
 
-If this Clojure version is out of date, look for the Linux version on [Getting Started](https://www.clojure.org/guides/getting_started) and replace the version from there into the url. I.e. "https:/[]()/download.clojure.org/install/win-install-1.11.1.1113.ps1" could become "https:/[]()/download.clojure.org/install/win-install-1.11.1.1113.ps1"
+If this Clojure version is out of date, look for the Linux version on [Getting Started](https://www.clojure.org/guides/getting_started) and replace the version from there into the url. I.e. "https:/[]()/download.clojure.org/install/win-install-1.11.1.1165.ps1" could become "https:/[]()/download.clojure.org/install/win-install-1.11.1.1165.ps1"
 
 When you run the installer, you will be prompted with several possible install locations:
 
 ```
-PS Y:\Downloads> .\win-install-1.11.1.1113.ps1
+PS Y:\Downloads> .\win-install-1.11.1.1165.ps1
 Downloading Clojure tools
 WARNING: Clojure will install as a module in your PowerShell module path.
 
