@@ -1,4 +1,4 @@
-NOTE: Please refer to [Clojure on Windows installation instructions](https://clojure.org/guides/install_clojure#_windows_instructions) for the most recent guidance.
+# NOTE: Please refer to [Clojure on Windows installation instructions](https://clojure.org/guides/install_clojure#_windows_instructions) for the most recent guidance.
 
 ## Install clj Powershell
 
