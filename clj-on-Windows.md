@@ -1,6 +1,8 @@
-Currently, `clj` on Windows is in an alpha state. Please try it and provide feedback in the [TDEPS](https://dev.clojure.org/jira/browse/TDEPS) jira or on #clj-on-windows room on [Clojurians slack](http://clojurians.net/).
+NOTE: Please refer to [Clojure on Windows installation instructions](https://clojure.org/guides/install_clojure#_windows_instructions) for the most recent guidance.
 
-## Install
+## Install clj Powershell
+
+Currently, `clj` on Windows is in an alpha state. Please try it and provide feedback in the [TDEPS](https://dev.clojure.org/jira/browse/TDEPS) jira or on #clj-on-windows room on [Clojurians slack](http://clojurians.net/).
 
 Make sure [PowerShell 5](https://aka.ms/wmf5download) (or later, include [PowerShell Core](https://aka.ms/pscore6)) and [.NET Core SDK 2.1+ or .NET Framework 4.5+](https://www.microsoft.com/net/download) (or later) are installed. Also install Java 8+ and set JAVA_HOME in your environment variables. Then run:
 
